@@ -1,0 +1,1 @@
+$(function(){ $('#accordion').accordion({collapsible:true,heightStyle:'content'}); $('#dragBox').draggable({containment:'#uiStage'}); $('#uiToggle').on('click',()=>$('#dragBox').toggle('blind',{},400)); });

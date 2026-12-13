@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Videó lejátszása – Y5KZ61</title>
+<style>
+body{font-family:Arial;max-width:850px;margin:20px auto}header,footer{padding:10px;border-bottom:1px solid #aaa}footer{margin-top:20px;border-top:1px solid #aaa;text-align:right}video{width:min(100%,600px)}button{margin:4px;padding:6px;cursor:pointer}.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:5px}
+</style>
+
+</head>
+<body>
+<header><h1>Videó lejátszása – Y5KZ61</h1></header><main><video id="media" controls preload="metadata"><source src="y5kz61_video.mp4" type="video/mp4"></video><div class="controls"><button type="button" title="Indítás" aria-label="Indítás" onclick="control('play')">Indítás</button><button type="button" title="Leállítás" aria-label="Leállítás" onclick="control('pause')">Leállítás</button><button type="button" title="Indítás / leállítás" aria-label="Indítás / leállítás" onclick="control('toggle')">Indítás / leállítás</button><button type="button" title="Néma" aria-label="Néma" onclick="control('mute')">Néma</button><button type="button" title="Halk" aria-label="Halk" onclick="control('quiet')">Halk</button><button type="button" title="Hangos" aria-label="Hangos" onclick="control('loud')">Hangos</button><button type="button" title="Nagyon lassú" aria-label="Nagyon lassú" onclick="control('rate025')">Nagyon lassú</button><button type="button" title="Lassú" aria-label="Lassú" onclick="control('rate05')">Lassú</button><button type="button" title="Normál" aria-label="Normál" onclick="control('rate1')">Normál</button><button type="button" title="Gyorsabb" aria-label="Gyorsabb" onclick="control('rate15')">Gyorsabb</button><button type="button" title="Nagyon gyors" aria-label="Nagyon gyors" onclick="control('rate2')">Nagyon gyors</button><button type="button" title="Befejeződött-e?" aria-label="Befejeződött-e?" onclick="control('ended')">Befejeződött-e?</button><button type="button" title="Hossz (mp)" aria-label="Hossz (mp)" onclick="control('duration')">Hossz (mp)</button><button type="button" title="Jelenlegi pozíció" aria-label="Jelenlegi pozíció" onclick="control('position')">Jelenlegi pozíció</button></div><p>A videó helyi fájlból játszható le.</p></main><footer>Forrás: <a href="https://www.w3schools.com/html/mov_bbb.mp4">https://www.w3schools.com/html/mov_bbb.mp4</a></footer>
+<script>
+const media=document.getElementById('media');
+function control(action){
+ if(action==='play')media.play().catch(()=>alert('A média nem játszható le.'));
+ else if(action==='pause')media.pause();
+ else if(action==='toggle'){if(media.paused)control('play');else media.pause();}
+ else if(action==='mute')media.muted=true;
+ else if(action==='quiet'){media.muted=false;media.volume=0.25;}
+ else if(action==='loud'){media.muted=false;media.volume=1;}
+ else if(action.startsWith('rate')){media.playbackRate={rate025:0.25,rate05:0.5,rate1:1,rate15:1.5,rate2:2}[action];}
+ else if(action==='ended')alert(media.ended?'Igen':'Nem');
+ else if(action==='duration')alert(Number.isFinite(media.duration)?media.duration.toFixed(2)+' mp':'A média még nem töltődött be.');
+ else if(action==='position')alert(media.currentTime.toFixed(2)+' mp');
+ else if(action==='jump')media.currentTime=Math.min(90,Number.isFinite(media.duration)?media.duration:90);
+ else if(action==='yes'||action==='no'){new Audio(action+'.mp3').play().catch(()=>alert('A hang nem játszható le.'));}
+}
+
+</script>
+</body>
+</html>

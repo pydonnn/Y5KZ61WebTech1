@@ -1,0 +1,10 @@
+1a: mongosh
+use vendeglatas
+exit
+
+1b: A parancssorban, ebben a mappában (friss gyakorló adatbázis esetén):
+mongoimport --db vendeglatas --collection ettermek --file ettermek.json --jsonArray
+mongoimport --db vendeglatas --collection szakacsok --file szakacsok.json --jsonArray
+
+1c–5: mongosh vendeglatas vendeglatas.js
+A script módosít és töröl is, csak a gyakorló adatbázison futtasd, egyszer. Az explain kimenete a MongoDB verziójától és az optimalizálótól függ. Ha kis adathalmaznál COLLSCAN marad, ellenőrizd az indexet: db.ettermek.find({nev:"Gundel"}).hint({nev:1}).explain("executionStats").

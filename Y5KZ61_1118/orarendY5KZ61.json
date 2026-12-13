@@ -1,0 +1,110 @@
+{
+    "Y5KZ61_orarend": {
+        "ora": [
+            {
+                "targy": "Számítógép hálózatok",
+                "idopont": {
+                    "nap": "Hétfő",
+                    "tol": "08:00",
+                    "ig": "10:00"
+                },
+                "helyszin": "I. előadó",
+                "oktato": "Dr. Kovács Szilveszter Dezső",
+                "szak": "Nincs megadva",
+                "tipus": "Elmélet",
+                "kurzuskod": "00"
+            },
+            {
+                "targy": "Web technológiák 1.",
+                "idopont": {
+                    "nap": "Hétfő",
+                    "tol": "10:00",
+                    "ig": "12:00"
+                },
+                "helyszin": "V. előadó",
+                "oktato": "Dr. Agárdi Anita",
+                "szak": "Nincs megadva",
+                "tipus": "Elmélet",
+                "kurzuskod": "00"
+            },
+            {
+                "targy": "Adatbázisrendszerek I.",
+                "idopont": {
+                    "nap": "Kedd",
+                    "tol": "08:00",
+                    "ig": "10:00"
+                },
+                "helyszin": "I. előadó",
+                "oktato": "Dr. Kovács László József",
+                "szak": "Nincs megadva",
+                "tipus": "Elmélet",
+                "kurzuskod": "00"
+            },
+            {
+                "targy": "Mesterséges intelligencia alapok",
+                "idopont": {
+                    "nap": "Kedd",
+                    "tol": "08:00",
+                    "ig": "10:00"
+                },
+                "helyszin": "XXXIII. előadó",
+                "oktato": "Kunné Dr. Tamás Judit;Fazekas Levente Áron",
+                "szak": "Nincs megadva",
+                "tipus": "Gyakorlat",
+                "kurzuskod": "01"
+            },
+            {
+                "targy": "Mesterséges intelligencia alapok",
+                "idopont": {
+                    "nap": "Kedd",
+                    "tol": "10:00",
+                    "ig": "12:00"
+                },
+                "helyszin": "XXXII. előadó",
+                "oktato": "Kunné Dr. Tamás Judit;Fazekas Levente Áron",
+                "szak": "Nincs megadva",
+                "tipus": "Elmélet",
+                "kurzuskod": "00"
+            },
+            {
+                "targy": "Adatbázisrendszerek I.",
+                "idopont": {
+                    "nap": "Kedd",
+                    "tol": "12:00",
+                    "ig": "14:00"
+                },
+                "helyszin": "In/114",
+                "oktato": "Szűcs Miklós",
+                "szak": "Nincs megadva",
+                "tipus": "Gyakorlat",
+                "kurzuskod": "04"
+            },
+            {
+                "targy": "Web technológiák 1.",
+                "idopont": {
+                    "nap": "Szerda",
+                    "tol": "10:00",
+                    "ig": "12:00"
+                },
+                "helyszin": "In/101",
+                "oktato": "Dr. Bednarik László",
+                "szak": "Nincs megadva",
+                "tipus": "Gyakorlat",
+                "kurzuskod": "02"
+            },
+            {
+                "targy": "Számítógép hálózatok",
+                "idopont": {
+                    "nap": "Csütörtök",
+                    "tol": "10:00",
+                    "ig": "12:00"
+                },
+                "helyszin": "I. előadó",
+                "oktato": "Dr. Kovács Szilveszter Dezső",
+                "szak": "Nincs megadva",
+                "tipus": "Gyakorlat",
+                "kurzuskod": "01"
+            }
+        ]
+    }
+}
